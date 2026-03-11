@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋游戏</title>
+    <link rel="stylesheet" href="gomoku.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>五子棋游戏</h1>
+        
+        <div class="game-info">
+            <div class="player-info">
+                <div class="player-item active" id="black-player">
+                    <span class="piece black-piece"></span>
+                    <span>黑方</span>
+                    <span class="timer" id="black-timer">00:00</span>
+                </div>
+                <div class="player-item" id="white-player">
+                    <span class="piece white-piece"></span>
+                    <span>白方</span>
+                    <span class="timer" id="white-timer">00:00</span>
+                </div>
+            </div>
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span>步数:</span>
+                    <span id="move-count">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="board-wrapper">
+            <canvas id="board-canvas" width="450" height="450"></canvas>
+            <div class="winner-overlay" id="winner-overlay">
+                <div class="winner-content">
+                    <span id="winner-text"></span>
+                    <button id="play-again-btn">再来一局</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <button class="btn primary" id="restart-btn">重新开始</button>
+            <button class="btn secondary" id="undo-btn" disabled>悔棋</button>
+            <button class="btn secondary" id="new-game-btn">新游戏</button>
+        </div>
+
+        <div class="history-panel">
+            <h3>历史记录</h3>
+            <div class="history-list" id="history-list">
+                <p class="empty-hint">暂无记录</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="gomoku.js"></script>
+</body>
+</html>
